@@ -1,0 +1,10 @@
+{
+  "required": true,
+  "package": "com.soulsmod.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": ["PlayerDeathMixin"],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

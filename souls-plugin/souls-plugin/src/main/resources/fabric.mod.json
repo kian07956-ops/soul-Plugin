@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "soulsmod",
+  "version": "${version}",
+  "name": "Souls Mod",
+  "description": "A soul-based survival mod where players collect and lose souls.",
+  "authors": ["SoulsMod"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/soulsmod/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.soulsmod.SoulsMod"]
+  },
+  "mixins": ["soulsmod.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15.7",
+    "fabric-api": "*",
+    "minecraft": "~1.20.4",
+    "java": ">=17"
+  }
+}
